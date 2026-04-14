@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional autism awareness website promoting respect, understanding, and inclusion.">
+  <title>Autism Awareness</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- READING PROGRESS BAR -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+</button>
+
+<!-- HEADER -->
+<header id="siteHeader">
+  <div class="container header-content">
+    <a href="#home" class="logo-link">
+      <span class="logo-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+      </span>
+      <h1 class="logo">Autism Awareness</h1>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="siteNav">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#what" class="nav-link">What Is Autism?</a></li>
+        <li><a href="#spectrum" class="nav-link">Spectrum</a></li>
+        <li><a href="#traits" class="nav-link">Traits</a></li>
+        <li><a href="#communication" class="nav-link">Communication</a></li>
+        <li><a href="#resources" class="nav-link nav-button">Resources</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="heroCanvas"></canvas>
+  <div class="container hero-content">
+    <div class="hero-badge">Educational Resource</div>
+    <h2>Understanding Autism<br><em>With Respect</em></h2>
+    <p>Autism is part of human diversity. This website provides calm, evidence-based information to promote awareness, inclusion, and respectful communication.</p>
+    <div class="hero-actions">
+      <a href="#what" class="primary-btn">Learn More</a>
+      <a href="#resources" class="ghost-btn">View Resources</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll to explore</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band" id="statsBand">
+  <div class="container stats-grid">
+    <div class="stat-item">
+      <div class="stat-top"><span class="stat-number" data-target="1">0</span><span class="stat-unit"> in 100</span></div>
+      <span class="stat-label">people globally are autistic</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-top"><span class="stat-number" data-target="3">0</span><span class="stat-unit"> yrs</span></div>
+      <span class="stat-label">typical age of early diagnosis</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-top"><span class="stat-number" data-target="4">0</span><span class="stat-unit">×</span></div>
+      <span class="stat-label">more commonly diagnosed in boys</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-top"><span class="stat-number" data-target="3">0</span><span class="stat-unit"> levels</span></div>
+      <span class="stat-label">on the diagnostic spectrum</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- WHAT IS AUTISM -->
+<section id="what" class="section reveal">
+  <div class="container two-col">
+    <div class="section-text">
+      <div class="section-tag">Overview</div>
+      <h2>What Is Autism?</h2>
+      <p>Autism, or Autism Spectrum Disorder (ASD), is a neurological condition — meaning it relates to how the brain develops and works. It affects how a person communicates, interacts with others, processes information, and experiences the world around them. Autism is not an illness or disease. It cannot be "caught," and it is not caused by poor parenting or lifestyle choices. It is simply a different way of thinking and experiencing life.</p>
+      <p>Autism is present from birth and lasts throughout a person's entire life. It is usually identified in early childhood, often before the age of three, although some individuals — especially girls and those with milder support needs — may not receive a diagnosis until later in childhood, adolescence, or even adulthood.</p>
+      <p>Globally, autism affects an estimated 1 in 100 people, according to the World Health Organization. In Saudi Arabia, awareness and early diagnosis have improved significantly, with organizations such as the Saudi Autism Society working to support individuals and families.</p>
+      <p>Many autistic individuals have remarkable strengths — including exceptional memory, deep focus, honesty, attention to detail, and creative thinking. The key lies in understanding both strengths and challenges, responding with patience, respect, and practical help.</p>
+      <p>Because every autistic person is unique, there is no single "look" or "type" of autism. This is why professionals describe it as a <strong>spectrum</strong> — a wide range of experiences and support needs that vary greatly from one individual to another.</p>
+    </div>
+    <div class="section-visual">
+      <div class="info-card-stack">
+        <div class="info-card ic-blue">
+          <div class="ic-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+          </div>
+          <div>
+            <strong>Neurological</strong>
+            <p>A difference in brain development, not a disease</p>
+          </div>
+        </div>
+        <div class="info-card ic-soft">
+          <div class="ic-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div>
+            <strong>Lifelong</strong>
+            <p>Present from birth, persists throughout life</p>
+          </div>
+        </div>
+        <div class="info-card ic-blue">
+          <div class="ic-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+          </div>
+          <div>
+            <strong>A Spectrum</strong>
+            <p>Presents uniquely in every individual</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECTRUM -->
+<section id="spectrum" class="section alt reveal">
+  <div class="container">
+    <div class="section-tag">Diagnosis</div>
+    <h2>Autism as a Spectrum</h2>
+    <p class="section-intro">The word "spectrum" reflects the vast range of ways autism presents. Two autistic people can seem almost nothing alike in terms of abilities, behaviors, and support needs — yet both deserve equal respect and care.</p>
+
+    <div class="spectrum-bar-wrapper">
+      <div class="spectrum-bar">
+        <div class="sb-segment sb-1">Level 1</div>
+        <div class="sb-segment sb-2">Level 2</div>
+        <div class="sb-segment sb-3">Level 3</div>
+      </div>
+      <div class="sb-labels">
+        <span>Requiring Support</span>
+        <span>Requiring Substantial Support</span>
+        <span>Requiring Very Substantial Support</span>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="level1">Level 1</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="level2">Level 2</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="level3">Level 3</button>
+    </div>
+
+    <div class="tab-content active" id="level1">
+      <div class="level-card lc-1">
+        <div class="level-header">
+          <div class="level-badge lb-1">Level 1</div>
+          <h3>Requiring Support</h3>
+        </div>
+        <p>People at Level 1 can communicate verbally and often manage many aspects of daily life independently. However, they may find it difficult to start or maintain conversations, struggle to make or keep friends, and may come across as blunt or socially awkward — not out of rudeness, but because social rules that feel natural to most people are genuinely confusing to them.</p>
+        <p>They may have strong preferences for routine and find unexpected changes stressful. With the right support — social skills coaching, a structured environment, or understanding from those around them — many Level 1 autistic individuals thrive in school, work, and community settings.</p>
+        <div class="level-tags">
+          <span>Verbal communication</span>
+          <span>Social awkwardness</span>
+          <span>Routine preference</span>
+          <span>Often independent</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="level2">
+      <div class="level-card lc-2">
+        <div class="level-header">
+          <div class="level-badge lb-2">Level 2</div>
+          <h3>Requiring Substantial Support</h3>
+        </div>
+        <p>People at Level 2 show more noticeable differences in communication and social behavior. They may speak in short sentences, repeat phrases they have heard before (known as echolalia), or struggle to respond in back-and-forth conversation. Social interactions can feel confusing or overwhelming.</p>
+        <p>They often rely heavily on routine and structure, and may become very distressed when changes occur unexpectedly. Sensory sensitivities tend to be more pronounced. Individuals at Level 2 benefit greatly from consistent support, tailored communication strategies, and a calm, predictable environment.</p>
+        <div class="level-tags">
+          <span>Echolalia</span>
+          <span>Sensory sensitivities</span>
+          <span>Needs daily support</span>
+          <span>Structured routine</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="level3">
+      <div class="level-card lc-3">
+        <div class="level-header">
+          <div class="level-badge lb-3">Level 3</div>
+          <h3>Requiring Very Substantial Support</h3>
+        </div>
+        <p>People at Level 3 face significant challenges across communication and daily functioning. Some may have very limited or no spoken language, relying on alternative methods — such as picture boards, sign language, or speech-generating devices. Repetitive behaviors and strong resistance to change can be intense.</p>
+        <p>Sensory processing difficulties may significantly affect comfort and ability to function in everyday environments. Individuals at Level 3 typically require full-time, specialized support. With consistent, personalized care, their quality of life can be meaningfully improved.</p>
+        <div class="level-tags">
+          <span>Limited verbal language</span>
+          <span>AAC devices</span>
+          <span>Full-time support</span>
+          <span>Intense sensory needs</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="section-note">These levels describe <em>support needs</em> — they do not measure intelligence, worth, or potential. Every individual deserves to be seen as a whole person, not defined solely by their diagnosis or level.</p>
+  </div>
+</section>
+
+<!-- TRAITS -->
+<section id="traits" class="section reveal">
+  <div class="container">
+    <div class="section-tag">Characteristics</div>
+    <h2>Common Traits</h2>
+    <p class="section-intro">While no two autistic people are the same, certain traits appear commonly across the spectrum, in different combinations and to varying degrees.</p>
+
+    <div class="accordion" id="traitsAccordion">
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span class="acc-icon">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </span>
+          Communication Differences
+          <span class="acc-arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="accordion-body">
+          <p>Some autistic individuals may find spoken language difficult or exhausting. Others speak fluently but struggle with the social side of conversation — such as taking turns, understanding implied meaning, or interpreting tone of voice. Sarcasm, metaphors, and idioms can be confusing when taken literally. Some individuals prefer written communication over verbal conversation.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span class="acc-icon">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </span>
+          Social Interaction Challenges
+          <span class="acc-arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="accordion-body">
+          <p>Reading facial expressions, body language, and social cues does not come naturally to many autistic people. They may find it hard to know when to speak, how to express empathy in ways others recognize, or how to form and maintain friendships. This does not mean they lack empathy — many autistic people deeply value relationships; they simply experience and express them differently.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span class="acc-icon">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 014-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 01-4 4H3"/></svg>
+          </span>
+          Repetitive Behaviors and Routines
+          <span class="acc-arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="accordion-body">
+          <p>Repetitive movements — such as rocking, hand-flapping, or spinning — are common and often serve a calming or regulatory purpose. Many autistic individuals rely on strict routines and can become very anxious when disrupted. Intense, focused interests in specific topics (called "special interests") bring great joy and calm, and can become areas of impressive expertise.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span class="acc-icon">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </span>
+          Sensory Sensitivities
+          <span class="acc-arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="accordion-body">
+          <p>The autistic brain often processes sensory input differently. Some individuals are hypersensitive — everyday sounds, lights, textures, or smells can feel overwhelming or even painful. Others are hyposensitive and seek out strong sensory input. A crowded environment, flickering light, or certain fabric can cause significant distress, even when the same environment feels ordinary to others.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span class="acc-icon">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </span>
+          Strengths Often Associated with Autism
+          <span class="acc-arrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+        </button>
+        <div class="accordion-body">
+          <p>Many autistic individuals have exceptional strengths: strong attention to detail, excellent memory for facts and patterns, deep commitment to honesty, creative and original thinking, powerful focus and dedication, and the ability to think in highly systematic or logical ways. These strengths can be tremendous assets in the right environment — and should always be celebrated.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNICATION -->
+<section id="communication" class="section alt reveal">
+  <div class="container">
+    <div class="section-tag">Guidance</div>
+    <h2>Respectful Communication</h2>
+    <p class="section-intro">How we communicate with autistic individuals matters deeply. The following guidance is organized by support level — though the most important rule always applies: follow the individual's lead.</p>
+
+    <div class="comm-tabs" role="tablist">
+      <button class="comm-tab active" data-comm="c1" role="tab">Level 1</button>
+      <button class="comm-tab" data-comm="c2" role="tab">Level 2</button>
+      <button class="comm-tab" data-comm="c3" role="tab">Level 3</button>
+    </div>
+
+    <div class="comm-panel active" id="c1">
+      <div class="card-grid">
+        <div class="card card-do">
+          <h3><span class="card-badge badge-do">✓ Do</span></h3>
+          <ul>
+            <li>Use clear, direct, and literal language — avoid idioms or figures of speech</li>
+            <li>Give them time to process and respond; don't rush or fill silences immediately</li>
+            <li>Be patient if they go into detail about a topic they're passionate about</li>
+            <li>Communicate preferences or changes in writing when possible</li>
+            <li>Acknowledge that they may find eye contact uncomfortable — this is normal</li>
+          </ul>
+        </div>
+        <div class="card card-dont">
+          <h3><span class="card-badge badge-dont">✕ Don't</span></h3>
+          <ul>
+            <li>Use heavy sarcasm, metaphors, or rhetorical questions</li>
+            <li>Pressure them into social situations they've expressed discomfort with</li>
+            <li>Dismiss their concerns as overreactions — their stress is real</li>
+            <li>Force or demand eye contact</li>
+            <li>Make assumptions about their feelings; ask directly instead</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="comm-panel" id="c2">
+      <div class="card-grid">
+        <div class="card card-do">
+          <h3><span class="card-badge badge-do">✓ Do</span></h3>
+          <ul>
+            <li>Use short, simple sentences and speak calmly and clearly</li>
+            <li>Use visual aids, gestures, or picture cards to support understanding</li>
+            <li>Maintain a calm, predictable environment when interacting</li>
+            <li>Give advance notice of any changes to routine in a clear, simple way</li>
+            <li>Celebrate small achievements and respond positively to communication attempts</li>
+          </ul>
+        </div>
+        <div class="card card-dont">
+          <h3><span class="card-badge badge-dont">✕ Don't</span></h3>
+          <ul>
+            <li>Use long, complex sentences with multiple instructions at once</li>
+            <li>React with frustration if communication is slow or unclear</li>
+            <li>Dismiss repetitive behaviors as bad behavior — they serve a calming purpose</li>
+            <li>Create sudden changes without preparation</li>
+            <li>Mimic or mock echolalia; it is a valid communication tool</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="comm-panel" id="c3">
+      <div class="card-grid">
+        <div class="card card-do">
+          <h3><span class="card-badge badge-do">✓ Do</span></h3>
+          <ul>
+            <li>Use their preferred communication method — AAC devices, picture systems, or gestures</li>
+            <li>Be consistent and calm; use the same words/signals for key interactions</li>
+            <li>Watch for non-verbal cues — body language, sounds, or behavior signal needs</li>
+            <li>Work closely with caregivers and therapists to understand individual signals</li>
+            <li>Provide a sensory-friendly, low-stimulation environment whenever possible</li>
+          </ul>
+        </div>
+        <div class="card card-dont">
+          <h3><span class="card-badge badge-dont">✕ Don't</span></h3>
+          <ul>
+            <li>Assume lack of speech means lack of understanding — always speak with respect</li>
+            <li>Overwhelm with too many stimuli, people, or instructions at once</li>
+            <li>Physically force interaction or touch without clear consent signals</li>
+            <li>Ignore or dismiss distress behaviors — they are a form of communication</li>
+            <li>Speak about the person as if they are not present</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout-box">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <p>Regardless of support level, the foundation of respectful communication is simple: treat every autistic person as an individual deserving of dignity, patience, and genuine understanding. When in doubt — ask, and truly listen to the answer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources" class="section reveal">
+  <div class="container">
+    <div class="section-tag">Further Reading</div>
+    <h2>Resources</h2>
+    <p class="section-intro">The following organizations and sources were used in compiling this website and are recommended for further reading:</p>
+
+    <div class="resources-grid">
+      <a href="https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders" target="_blank" class="resource-card">
+        <div class="rc-org">WHO</div>
+        <div class="rc-body">
+          <strong>World Health Organization</strong>
+          <p>Autism Spectrum Disorders Fact Sheet — global statistics, prevalence data, and public health guidance.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://www.psychiatry.org/psychiatrists/practice/dsm" target="_blank" class="resource-card">
+        <div class="rc-org">DSM-5</div>
+        <div class="rc-body">
+          <strong>American Psychiatric Association</strong>
+          <p>The diagnostic framework defining autism levels and clinical classification criteria.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://www.autismksa.com" target="_blank" class="resource-card">
+        <div class="rc-org">KSA</div>
+        <div class="rc-body">
+          <strong>Saudi Autism Society</strong>
+          <p>جمعية التوحد السعودية — support services, resources, and awareness campaigns within Saudi Arabia.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://www.autismspeaks.org" target="_blank" class="resource-card">
+        <div class="rc-org">AS</div>
+        <div class="rc-body">
+          <strong>Autism Speaks</strong>
+          <p>International advocacy offering research updates, toolkits, and community resources for families.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://www.autism.org.uk" target="_blank" class="resource-card">
+        <div class="rc-org">NAS</div>
+        <div class="rc-body">
+          <strong>National Autistic Society (UK)</strong>
+          <p>Comprehensive guides on understanding autism, communication strategies, and daily life support.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://www.cdc.gov/autism" target="_blank" class="resource-card">
+        <div class="rc-org">CDC</div>
+        <div class="rc-body">
+          <strong>Centers for Disease Control</strong>
+          <p>Data on autism prevalence, early signs, developmental milestones, and screening tools.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+      <a href="https://autismsciencefoundation.org" target="_blank" class="resource-card">
+        <div class="rc-org">ASF</div>
+        <div class="rc-body">
+          <strong>Autism Science Foundation</strong>
+          <p>Science-based information and research summaries on causes, treatments, and support strategies.</p>
+        </div>
+        <div class="rc-arrow">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-icon footer-icon">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+      </span>
+      <span>Autism Awareness</span>
+    </div>
+    <p class="footer-copy">© 2026 Autism Awareness · Educational Project · Information sourced from WHO, DSM-5, and leading autism organizations.</p>
+    <nav class="footer-nav">
+      <a href="#home">Home</a>
+      <a href="#what">About</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
